@@ -1,0 +1,89 @@
+{
+  "fonte": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "licenca": "MIT",
+  "copyright": "Copyright (c) 2020 Microsoft",
+  "commit": "0943055db6ec570bcef9f2c8b41c9e5467c808f9",
+  "citacaoSugerida": "Gonzalez-Franco et al. (2020). The Rocketbox Library and the Utility of Freely Available Rigged Avatars. Frontiers in Virtual Reality. doi:10.3389/frvir.2020.561558",
+  "avatares": {
+    "Medical_Male_03": {
+      "pasta": "Assets/Avatars/Professions/Medical_Male_03",
+      "fbxBlobSha": "c2033a653554dcf2b35c5d2bdcd14fa61f005968"
+    },
+    "Medical_Female_01": {
+      "pasta": "Assets/Avatars/Professions/Medical_Female_01",
+      "fbxBlobSha": "dad7fc77e6c1f33404f0ee0d1dbfb885de88cc35"
+    },
+    "Medical_Male_04": {
+      "pasta": "Assets/Avatars/Professions/Medical_Male_04",
+      "fbxBlobSha": "3917f4052beeb59df0de3a40b90af92e9d2670b1"
+    },
+    "Medical_Female_02": {
+      "pasta": "Assets/Avatars/Professions/Medical_Female_02",
+      "fbxBlobSha": "1a7f1f167dd31ce8e9f8f9af7fe94036ee817d63"
+    },
+    "Medical_Male_02": {
+      "pasta": "Assets/Avatars/Professions/Medical_Male_02",
+      "fbxBlobSha": "d3106c31cc3972dbbdb832a1cb36009df7485fca"
+    },
+    "Medical_Male_01": {
+      "pasta": "Assets/Avatars/Professions/Medical_Male_01",
+      "fbxBlobSha": "612eb4d79de6588c2e2fdf91fc06e20093d08170"
+    },
+    "Male_Adult_05": {
+      "pasta": "Assets/Avatars/Adults/Male_Adult_05",
+      "fbxBlobSha": "41ae8205dfc179e1243c487ffd50c02461e02d01"
+    },
+    "Male_Adult_14": {
+      "pasta": "Assets/Avatars/Adults/Male_Adult_14",
+      "fbxBlobSha": "af041c19f5f0e1de4e2ef8531f9e4f34a34f1f36"
+    },
+    "Male_Adult_08": {
+      "pasta": "Assets/Avatars/Adults/Male_Adult_08",
+      "fbxBlobSha": "2e6936c594c9c65b44916839340be3b4eecd2202"
+    },
+    "Female_Adult_02": {
+      "pasta": "Assets/Avatars/Adults/Female_Adult_02",
+      "fbxBlobSha": "9a165315f36c7a34e339919f84419a9f0b90fa0a"
+    },
+    "Female_Adult_01": {
+      "pasta": "Assets/Avatars/Adults/Female_Adult_01",
+      "fbxBlobSha": "59e6c03fa86691cda806ef5d5b040e462c0fb9c1"
+    },
+    "Male_Child_01": {
+      "pasta": "Assets/Avatars/Children/Male_Child_01",
+      "fbxBlobSha": "c203ce7399bc611f71e2cf7fe418e3706aa92fee"
+    },
+    "Female_Child_01": {
+      "pasta": "Assets/Avatars/Children/Female_Child_01",
+      "fbxBlobSha": "24882ec1809ae617788ccc63c686479a5fea67e4"
+    },
+    "Male_Adult_03": {
+      "pasta": "Assets/Avatars/Adults/Male_Adult_03",
+      "fbxBlobSha": "9e81e1cee43804851693c7874840e4f76f762126"
+    },
+    "Male_Adult_04": {
+      "pasta": "Assets/Avatars/Adults/Male_Adult_04",
+      "fbxBlobSha": "b74a2a8e261a16bebb7acd7335dc41f8c6b7b41e"
+    },
+    "Male_Adult_12": {
+      "pasta": "Assets/Avatars/Adults/Male_Adult_12",
+      "fbxBlobSha": "15d4f8501d5703600cb3d8a94765a3de1029aaf6"
+    },
+    "Female_Adult_03": {
+      "pasta": "Assets/Avatars/Adults/Female_Adult_03",
+      "fbxBlobSha": "9ff910a80e1572c35f9064bfe649c58898f946c2"
+    },
+    "Female_Adult_09": {
+      "pasta": "Assets/Avatars/Adults/Female_Adult_09",
+      "fbxBlobSha": "44874e79c90d36a84ca754c14d56e893ac21dff1"
+    },
+    "Female_Adult_13": {
+      "pasta": "Assets/Avatars/Adults/Female_Adult_13",
+      "fbxBlobSha": "a1299e19788000dab993077e33911ec4511eefb0"
+    },
+    "Male_Child_02": {
+      "pasta": "Assets/Avatars/Children/Male_Child_02",
+      "fbxBlobSha": "395d432e4f69d2637079eab562b79557bf70c5bd"
+    }
+  }
+}
